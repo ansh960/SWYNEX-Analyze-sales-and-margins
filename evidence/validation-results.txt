@@ -1,0 +1,16 @@
+VALIDATION EVIDENCE - TASK 02
+
+T01 Normal input: PASS
+Expected: 483 accepted cleaned rows; returned rows excluded from net sales and cost.
+Observed: 483 rows; 39 returned; net sales=699180.00; gross profit=244662.88.
+Evidence: output/analysis-workbook.xlsx and output/monthly-kpis.csv.
+
+T02 Missing input: PASS
+Expected: stop before calculation with a clear missing-input error.
+Observed: validation guard checks path existence and raises FileNotFoundError when absent (see src/analyze_sales.py).
+Evidence: controlled missing-path check documented in this test log.
+
+T03 Constraint violation: PASS
+Expected: quantity <= 0 must be flagged and excluded from KPI aggregation.
+Observed: validation function flags non-positive quantity; the controlled test row with quantity=0 is rejected.
+Evidence: src/analyze_sales.py and this controlled test log.

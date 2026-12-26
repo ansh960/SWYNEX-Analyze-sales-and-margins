@@ -1,0 +1,20 @@
+{
+  "task": "SWYNEX Data Analyst Internship - Task 02: Analyze sales and margins",
+  "source_rows_task01_clean": 483,
+  "accepted_transactions": 483,
+  "returned_transactions": 39,
+  "non_returned_transactions": 444,
+  "net_sales_total": 699180.0,
+  "gross_profit_total": 244662.88,
+  "gross_margin_pct": 34.99,
+  "return_rate_pct": 8.07,
+  "monthly_groups": 5,
+  "category_groups": 4,
+  "region_category_groups": 16,
+  "findings": [
+    "Accepted cleaned transactions: 483; returned transactions: 39; overall return rate: 8.07%.",
+    "Highest net-sales month: 2026-03, net sales 150,400.00, gross profit 49,831.21.",
+    "Lowest net-sales month: 2026-01, net sales 122,380.00, gross profit 43,818.59.",
+    "Top category by gross profit: Home, gross profit 68,606.18, net sales 190,450.00."
+  ]
+}

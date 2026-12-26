@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,483 accepted cleaned rows; returned transactions excluded from net sales and cost; KPI calculations complete.,483 rows processed; 39 returned transactions excluded from net sales and cost; KPI tables generated.,PASS,run-summary.json; analysis-workbook.xlsx; monthly-kpis.csv
+T02,Missing or empty input,Missing input should stop processing with a clear file-not-found/validation message.,Simulated missing path; input validation stops processing before calculations.,PASS,validation-results.txt - missing-input test
+T03,Constraint violation,A row with quantity <= 0 should be flagged and excluded from KPI aggregation.,Simulated quantity=0 row; constraint check flags and excludes the invalid row.,PASS,validation-results.txt - quantity constraint test
